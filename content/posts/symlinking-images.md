@@ -1,8 +1,8 @@
 +++
-title: "Symlinking Images Straight From Thunar"
+title = "Symlinking Images Straight From Thunar"
 date = 2026-12-17T11:52:52Z
 draft = false
-tags: ["linux", "xfce", "thunar", "bash", "python"]
+tags = ["linux", "xfce", "thunar", "bash", "python"]
 +++
 
 Symlinking images is one of those little jobs I do constantly. My old method got there in the end, but it took a text editor, a terminal and a fair bit of careful typing. These days it's a right-click in Thunar: select the images, choose a folder and that's it.
