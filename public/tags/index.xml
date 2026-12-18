@@ -10,9 +10,135 @@
 		
 		
 		
-			<lastBuildDate>Tue, 22 Sep 2026 11:17:54 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 17 Dec 2026 11:52:52 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bash</title>
+				<link>http://localhost:1313/tags/bash/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/tags/bash/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linux</title>
+				<link>http://localhost:1313/tags/linux/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/tags/linux/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python</title>
+				<link>http://localhost:1313/tags/python/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/tags/python/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Thunar</title>
+				<link>http://localhost:1313/tags/thunar/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/tags/thunar/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Xfce</title>
+				<link>http://localhost:1313/tags/xfce/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/tags/xfce/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Foss</title>
+				<link>http://localhost:1313/tags/foss/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/tags/foss/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Open Source</title>
+				<link>http://localhost:1313/tags/open-source/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/tags/open-source/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programming</title>
+				<link>http://localhost:1313/tags/programming/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/tags/programming/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Scripts</title>
+				<link>http://localhost:1313/tags/scripts/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/tags/scripts/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Computers</title>
+				<link>http://localhost:1313/tags/computers/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/tags/computers/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Happiness</title>
+				<link>http://localhost:1313/tags/happiness/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/tags/happiness/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Joy</title>
+				<link>http://localhost:1313/tags/joy/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/tags/joy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ramblings</title>
+				<link>http://localhost:1313/tags/ramblings/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/tags/ramblings/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tech</title>
+				<link>http://localhost:1313/tags/tech/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/tags/tech/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Life</title>
+				<link>http://localhost:1313/tags/life/</link>
+				<pubDate>Mon, 19 Oct 2026 12:24:57 +0100</pubDate>
+				<guid>http://localhost:1313/tags/life/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mindfulness</title>
+				<link>http://localhost:1313/tags/mindfulness/</link>
+				<pubDate>Mon, 19 Oct 2026 12:24:57 +0100</pubDate>
+				<guid>http://localhost:1313/tags/mindfulness/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Thoughts</title>
+				<link>http://localhost:1313/tags/thoughts/</link>
+				<pubDate>Mon, 19 Oct 2026 12:24:57 +0100</pubDate>
+				<guid>http://localhost:1313/tags/thoughts/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>DigitalFreedom</title>
+				<link>http://localhost:1313/tags/digitalfreedom/</link>
+				<pubDate>Sun, 18 Oct 2026 19:42:08 +0100</pubDate>
+				<guid>http://localhost:1313/tags/digitalfreedom/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Apt</title>
 				<link>http://localhost:1313/tags/apt/</link>
@@ -25,13 +151,6 @@
 				<link>http://localhost:1313/tags/dnf/</link>
 				<pubDate>Tue, 22 Sep 2026 11:17:54 +0100</pubDate>
 				<guid>http://localhost:1313/tags/dnf/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Linux</title>
-				<link>http://localhost:1313/tags/linux/</link>
-				<pubDate>Tue, 22 Sep 2026 11:17:54 +0100</pubDate>
-				<guid>http://localhost:1313/tags/linux/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -98,34 +217,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ramblings</title>
-				<link>http://localhost:1313/tags/ramblings/</link>
-				<pubDate>Thu, 10 Sep 2026 08:16:39 +0100</pubDate>
-				<guid>http://localhost:1313/tags/ramblings/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Thoughts</title>
-				<link>http://localhost:1313/tags/thoughts/</link>
-				<pubDate>Thu, 10 Sep 2026 08:16:39 +0100</pubDate>
-				<guid>http://localhost:1313/tags/thoughts/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>DigitalFreedom</title>
-				<link>http://localhost:1313/tags/digitalfreedom/</link>
-				<pubDate>Wed, 02 Sep 2026 14:25:08 +0100</pubDate>
-				<guid>http://localhost:1313/tags/digitalfreedom/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Mindfulness</title>
-				<link>http://localhost:1313/tags/mindfulness/</link>
-				<pubDate>Wed, 02 Sep 2026 14:25:08 +0100</pubDate>
-				<guid>http://localhost:1313/tags/mindfulness/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Firefox</title>
 				<link>http://localhost:1313/tags/firefox/</link>
 				<pubDate>Tue, 18 Aug 2026 07:09:57 +0100</pubDate>
@@ -151,13 +242,6 @@
 				<link>http://localhost:1313/tags/coffee/</link>
 				<pubDate>Tue, 18 Aug 2026 06:45:25 +0100</pubDate>
 				<guid>http://localhost:1313/tags/coffee/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Foss</title>
-				<link>http://localhost:1313/tags/foss/</link>
-				<pubDate>Tue, 21 Jul 2026 07:55:26 +0100</pubDate>
-				<guid>http://localhost:1313/tags/foss/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -189,20 +273,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Open Source</title>
-				<link>http://localhost:1313/tags/open-source/</link>
-				<pubDate>Sat, 08 Nov 2025 10:29:55 +0000</pubDate>
-				<guid>http://localhost:1313/tags/open-source/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Programming</title>
-				<link>http://localhost:1313/tags/programming/</link>
-				<pubDate>Sat, 08 Nov 2025 10:29:55 +0000</pubDate>
-				<guid>http://localhost:1313/tags/programming/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Rust</title>
 				<link>http://localhost:1313/tags/rust/</link>
 				<pubDate>Sat, 08 Nov 2025 10:29:55 +0000</pubDate>
@@ -214,13 +284,6 @@
 				<link>http://localhost:1313/tags/calm/</link>
 				<pubDate>Sat, 11 Oct 2025 10:33:50 +0100</pubDate>
 				<guid>http://localhost:1313/tags/calm/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Life</title>
-				<link>http://localhost:1313/tags/life/</link>
-				<pubDate>Sat, 11 Oct 2025 10:33:50 +0100</pubDate>
-				<guid>http://localhost:1313/tags/life/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -256,20 +319,6 @@
 				<link>http://localhost:1313/tags/proprietary-software/</link>
 				<pubDate>Sat, 16 Aug 2025 10:01:50 +0100</pubDate>
 				<guid>http://localhost:1313/tags/proprietary-software/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Tech</title>
-				<link>http://localhost:1313/tags/tech/</link>
-				<pubDate>Sat, 16 Aug 2025 10:01:50 +0100</pubDate>
-				<guid>http://localhost:1313/tags/tech/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Computers</title>
-				<link>http://localhost:1313/tags/computers/</link>
-				<pubDate>Mon, 11 Aug 2025 08:08:41 +0100</pubDate>
-				<guid>http://localhost:1313/tags/computers/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -424,13 +473,6 @@
 				<link>http://localhost:1313/tags/joe/</link>
 				<pubDate>Fri, 16 May 2025 07:40:40 +0100</pubDate>
 				<guid>http://localhost:1313/tags/joe/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Joy</title>
-				<link>http://localhost:1313/tags/joy/</link>
-				<pubDate>Fri, 16 May 2025 07:40:40 +0100</pubDate>
-				<guid>http://localhost:1313/tags/joy/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -672,24 +714,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Bash</title>
-				<link>http://localhost:1313/tags/bash/</link>
-				<pubDate>Fri, 06 Sep 2024 10:49:33 +0100</pubDate>
-				<guid>http://localhost:1313/tags/bash/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Coding</title>
 				<link>http://localhost:1313/tags/coding/</link>
 				<pubDate>Fri, 06 Sep 2024 10:49:33 +0100</pubDate>
 				<guid>http://localhost:1313/tags/coding/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Scripts</title>
-				<link>http://localhost:1313/tags/scripts/</link>
-				<pubDate>Fri, 06 Sep 2024 10:49:33 +0100</pubDate>
-				<guid>http://localhost:1313/tags/scripts/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -749,13 +777,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Happiness</title>
-				<link>http://localhost:1313/tags/happiness/</link>
-				<pubDate>Wed, 14 Aug 2024 06:32:12 +0100</pubDate>
-				<guid>http://localhost:1313/tags/happiness/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Bookmarks</title>
 				<link>http://localhost:1313/tags/bookmarks/</link>
 				<pubDate>Sun, 11 Aug 2024 10:12:52 +0100</pubDate>
@@ -802,13 +823,6 @@
 				<link>http://localhost:1313/tags/plugin/</link>
 				<pubDate>Tue, 09 Jul 2024 07:03:09 +0100</pubDate>
 				<guid>http://localhost:1313/tags/plugin/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Python</title>
-				<link>http://localhost:1313/tags/python/</link>
-				<pubDate>Tue, 09 Jul 2024 07:03:09 +0100</pubDate>
-				<guid>http://localhost:1313/tags/python/</guid>
 				<description></description>
 			</item>
 			<item>

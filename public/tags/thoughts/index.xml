@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Thu, 10 Sep 2026 08:16:39 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 19 Oct 2026 12:24:57 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/thoughts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A Bench at the End of the Universe</title>
+				<link>http://localhost:1313/posts/a-bench-at-the-end-of-the-universe/</link>
+				<pubDate>Mon, 19 Oct 2026 12:24:57 +0100</pubDate>
+				<guid>http://localhost:1313/posts/a-bench-at-the-end-of-the-universe/</guid>
+				<description>&lt;p&gt;Sometimes I wonder whether the universe really goes on forever, or whether, somewhere out there, beyond everything we have ever seen or could ever hope to understand, there might be an end.&lt;/p&gt;&#xA;&lt;p&gt;We tend to imagine the universe as something infinite, an endless expanse of stars, galaxies and darkness stretching out in every direction. But what if it isn&amp;rsquo;t? What if the universe is more like a road, a coastline or a vast piece of land? What if, somewhere beyond all that we know, there is a final boundary where everything simply stops?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Learning to Let Go of the Download Button</title>
+				<link>http://localhost:1313/posts/learning-to-let-go-of-the-download-button/</link>
+				<pubDate>Sun, 18 Oct 2026 19:42:08 +0100</pubDate>
+				<guid>http://localhost:1313/posts/learning-to-let-go-of-the-download-button/</guid>
+				<description>&lt;p&gt;There is a particular kind of optimism that comes with downloading something from the internet. You find an image you like, stumble across a video that catches your attention, or discover a collection of photographs that you simply must have. Without giving it much thought, you save it to your hard drive, tuck it away in a folder before moving on to the next thing.&lt;/p&gt;&#xA;&lt;p&gt;At the time, it feels perfectly reasonable. You like it, after all. You might want to look at it again. Perhaps you&amp;rsquo;ll appreciate it even more tomorrow, next week, or sometime in the distant future when you finally have a little more time on your hands.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>The Internets Teaser Trap</title>
 				<link>http://localhost:1313/posts/the-internets-teaser-trap/</link>

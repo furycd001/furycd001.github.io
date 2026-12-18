@@ -15,3 +15,6 @@ social = [
 
 # Enable RSS
 rss = true
+
+[markup.highlight]
+  noClasses = false

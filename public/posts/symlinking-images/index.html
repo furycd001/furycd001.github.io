@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Symlinking Images Straight From Thunar | Grey Matter</title>
+
+    <link rel="stylesheet" href="/css/main.css">
+
+
+      <script src="/js/main.js"></script>
+
+
+</head>
+<body>
+  <header>
+    <header>
+  <div class="header-content">
+    <h1><a href="http://localhost:1313/">Grey Matter</a></h1>
+    
+  </div>
+
+  <div class="header-actions">
+    <div class="tags">
+      
+        <a href="/tags"><img src="/hashtag.svg" alt="Tags" class="icon"></a>
+      
+    </div>
+
+    <div class="external-links">
+      
+        <a href="http://localhost:1313/index.xml"><img src="/rss.svg" alt="RSS" class="icon"></a>
+      
+      
+        <a href="https://github.com/furycd001"><img src="/github.svg" alt="GitHub" class="icon"></a>
+      
+      
+        <a href="https://github.com/furycd001/dots"><img src="/dotfiles.svg" alt="Dots" class="icon"></a>
+      
+      
+        <a href="https://fosstodon.org/@Furycd001"><img src="/mastodon.svg" alt="Mastodon" class="icon"></a>
+      
+      
+        <a href="mailto:jonnybowes2000@googlemail.com"><img src="/email.svg" alt="Email" class="icon"></a>
+      
+      
+        <a href="https://paypal.me/furycd001?country.x=GB&amp;locale.x=en_GB"><img src="/donate.svg" alt="Donate" class="icon"></a>
+      
+    </div>
+  </div>
+</header>
+
+  </header>
+  <main>
+    
+  <article>
+    <header class="post-header">
+      <h1 class="post-title">Symlinking Images Straight From Thunar</h1>
+      <p class="post-date">December 17, 2026</p>
+    </header>
+    
+    <p>Symlinking images is one of those little jobs I do constantly. My old method got there in the end, but it took a text editor, a terminal and a fair bit of careful typing. These days it&rsquo;s a right-click in Thunar: select the images, choose a folder and that&rsquo;s it.</p>
+<h2 id="the-old-way">The old way</h2>
+<p>I had this small function in my <code>.bashrc</code>:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># Symlink images..</span>
+</span></span><span class="line"><span class="cl">ninanina<span class="o">()</span> <span class="o">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">local</span> <span class="nv">dest</span><span class="o">=</span><span class="s2">&#34;</span><span class="nv">$1</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">shift</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> file in <span class="s2">&#34;</span><span class="nv">$@</span><span class="s2">&#34;</span><span class="p">;</span> <span class="k">do</span>
+</span></span><span class="line"><span class="cl">        ln -sf <span class="s2">&#34;</span><span class="nv">$PWD</span><span class="s2">/</span><span class="nv">$file</span><span class="s2">&#34;</span> <span class="s2">&#34;</span><span class="nv">$dest</span><span class="s2">/</span><span class="nv">$file</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">echo</span> <span class="s2">&#34;Linked </span><span class="nv">$file</span><span class="s2"> to </span><span class="nv">$dest</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">done</span>
+</span></span><span class="line"><span class="cl"><span class="o">}</span>
+</span></span></code></pre></div><p>The function was fine. Feeding it was the problem:</p>
+<ol>
+<li>Select the images in Thunar and copy them.</li>
+<li>Paste the paths into Sublime Text.</li>
+<li>Use find and replace to turn each path into a <code>ninanina Hey/ &quot;filename&quot;</code> command.</li>
+<li>Multi-cursor edit to add the closing quote on every line.</li>
+<li>Run the commands in a terminal.</li>
+</ol>
+<p>That&rsquo;s a lot of places to mistype something.</p>
+<h2 id="the-idea">The idea</h2>
+<p>Thunar already knows the full path of everything I&rsquo;ve selected, and it supports <strong>custom actions</strong> that pass those paths to a script. GTK also has a built-in file chooser, the same family of dialog you see when saving a file, which Python can open through PyGObject.</p>
+<p>So there&rsquo;s no need for something like yad or zenity here. It only needs Thunar, Python 3, GTK 3 and <code>python-gobject</code>. Most XFCE setups will have these already; on Arch (BTW !!), anything missing can easily be installed with <code>sudo pacman -S $packagename</code>.</p>
+<h2 id="installing-it">Installing it</h2>
+<p>Save the script below &amp; then run:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">./ninanina.sh
+</span></span><span class="line"><span class="cl">thunar -q
+</span></span></code></pre></div><p><code>thunar -q</code> closes Thunar so it reloads its actions. If the menu entry doesn&rsquo;t appear, Thunar probably hasn&rsquo;t fully quit (that caught me out), so run it again.</p>
+<h2 id="using-it">Using it</h2>
+<ol>
+<li>Select one or more images in Thunar.</li>
+<li>Right-click and choose <strong>Symlink to&hellip;</strong></li>
+<li>Pick a folder, or create a new one.</li>
+<li>Click <strong>Link here</strong>.</li>
+</ol>
+<p>It also works from a terminal, as long as <code>~/.local/bin</code> is on your <code>PATH</code>:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ninanina *.jpeg
+</span></span></code></pre></div><h2 id="how-it-works">How it works</h2>
+<p>The installer does two things:</p>
+<ul>
+<li>Writes a small Python script to <code>~/.local/bin/ninanina</code>.</li>
+<li>Adds a custom action to <code>~/.config/Thunar/uca.xml</code>, keeping your existing actions intact &amp; untouched.</li>
+</ul>
+<p>The action runs <code>ninanina %F</code>, where <code>%F</code> is Thunar&rsquo;s placeholder for the paths of all selected files. The script opens the folder chooser, starting where the images are, and links each one into whatever folder you pick.</p>
+<h2 id="safety-nets">Safety nets</h2>
+<p>The old function used <code>ln -sf</code>, which would happily replace a real file that had the same name. The new script is more careful:</p>
+<ul>
+<li><strong>Real files are never overwritten.</strong> They&rsquo;re skipped and listed in a warning.</li>
+<li><strong>Existing links to the same image</strong> are left alone.</li>
+<li><strong>Existing links pointing somewhere else</strong> with the same name are repointed.</li>
+<li><strong>Re-running the installer is safe</strong>, and it makes timestamped backups of files before changing them.</li>
+</ul>
+<p>One thing to remember: these are symlinks, not copies. If you move, rename or delete the original image, the link breaks.</p>
+<h2 id="the-full-script">The full script</h2>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="cp">#!/usr/bin/env bash
+</span></span></span><span class="line"><span class="cl"><span class="c1"># Installs &#34;Symlink to...&#34; for Thunar. Safe to re-run.</span>
+</span></span><span class="line"><span class="cl"><span class="nb">set</span> -euo pipefail
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nv">BIN</span><span class="o">=</span><span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">/.local/bin/ninanina&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">UCA</span><span class="o">=</span><span class="s2">&#34;</span><span class="si">${</span><span class="nv">XDG_CONFIG_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.config</span><span class="si">}</span><span class="s2">/Thunar/uca.xml&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">STAMP</span><span class="o">=</span><span class="s2">&#34;</span><span class="k">$(</span>date +%Y%m%d-%H%M%S<span class="k">)</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">python3 -c <span class="s1">&#39;import gi; gi.require_version(&#34;Gtk&#34;, &#34;3.0&#34;); from gi.repository import Gtk&#39;</span> 2&gt;/dev/null <span class="o">||</span> <span class="o">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">echo</span> <span class="s2">&#34;Missing PyGObject/GTK3 (python-gobject, gtk3). Nothing was changed.&#34;</span> &gt;<span class="p">&amp;</span><span class="m">2</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">exit</span> <span class="m">1</span>
+</span></span><span class="line"><span class="cl"><span class="o">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">backup<span class="o">()</span> <span class="o">{</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="o">[[</span> -e <span class="s2">&#34;</span><span class="nv">$1</span><span class="s2">&#34;</span> <span class="o">]]</span><span class="p">;</span> <span class="k">then</span>
+</span></span><span class="line"><span class="cl">        cp -a -- <span class="s2">&#34;</span><span class="nv">$1</span><span class="s2">&#34;</span> <span class="s2">&#34;</span><span class="nv">$1</span><span class="s2">.bak-</span><span class="nv">$STAMP</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">echo</span> <span class="s2">&#34;Backed up </span><span class="nv">$1</span><span class="s2"> -&gt; </span><span class="nv">$1</span><span class="s2">.bak-</span><span class="nv">$STAMP</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">fi</span>
+</span></span><span class="line"><span class="cl"><span class="o">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">mkdir -p <span class="s2">&#34;</span><span class="k">$(</span>dirname <span class="s2">&#34;</span><span class="nv">$BIN</span><span class="s2">&#34;</span><span class="k">)</span><span class="s2">&#34;</span> <span class="s2">&#34;</span><span class="k">$(</span>dirname <span class="s2">&#34;</span><span class="nv">$UCA</span><span class="s2">&#34;</span><span class="k">)</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">backup <span class="s2">&#34;</span><span class="nv">$BIN</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">backup <span class="s2">&#34;</span><span class="nv">$UCA</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nv">OLD</span><span class="o">=</span><span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">/.local/bin/ninanina-link&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="o">[[</span> -e <span class="s2">&#34;</span><span class="nv">$OLD</span><span class="s2">&#34;</span> <span class="o">]]</span><span class="p">;</span> <span class="k">then</span>
+</span></span><span class="line"><span class="cl">    mv -- <span class="s2">&#34;</span><span class="nv">$OLD</span><span class="s2">&#34;</span> <span class="s2">&#34;</span><span class="nv">$OLD</span><span class="s2">.bak-</span><span class="nv">$STAMP</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">echo</span> <span class="s2">&#34;Retired </span><span class="nv">$OLD</span><span class="s2"> -&gt; </span><span class="nv">$OLD</span><span class="s2">.bak-</span><span class="nv">$STAMP</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="k">fi</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">cat &gt; <span class="s2">&#34;</span><span class="nv">$BIN</span><span class="s2">&#34;</span> <span class="s">&lt;&lt;&#39;PY&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s">#!/usr/bin/env python3
+</span></span></span><span class="line"><span class="cl"><span class="s">&#34;&#34;&#34;Pick a folder in the GTK file chooser and symlink the given files into it.&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s">import os
+</span></span></span><span class="line"><span class="cl"><span class="s">import shutil
+</span></span></span><span class="line"><span class="cl"><span class="s">import subprocess
+</span></span></span><span class="line"><span class="cl"><span class="s">import sys
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">import gi
+</span></span></span><span class="line"><span class="cl"><span class="s">gi.require_version(&#34;Gtk&#34;, &#34;3.0&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">from gi.repository import Gtk
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">def link_files(files, dest):
+</span></span></span><span class="line"><span class="cl"><span class="s">    linked, skipped = 0, []
+</span></span></span><span class="line"><span class="cl"><span class="s">    for path in files:
+</span></span></span><span class="line"><span class="cl"><span class="s">        src = os.path.abspath(path)
+</span></span></span><span class="line"><span class="cl"><span class="s">        name = os.path.basename(src)
+</span></span></span><span class="line"><span class="cl"><span class="s">        link = os.path.join(dest, name)
+</span></span></span><span class="line"><span class="cl"><span class="s">        try:
+</span></span></span><span class="line"><span class="cl"><span class="s">            if os.path.abspath(link) == src:
+</span></span></span><span class="line"><span class="cl"><span class="s">                skipped.append(f&#34;{name}: already in that folder&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">                continue
+</span></span></span><span class="line"><span class="cl"><span class="s">            if os.path.islink(link):
+</span></span></span><span class="line"><span class="cl"><span class="s">                if os.path.realpath(link) == os.path.realpath(src):
+</span></span></span><span class="line"><span class="cl"><span class="s">                    skipped.append(f&#34;{name}: already linked&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">                    continue
+</span></span></span><span class="line"><span class="cl"><span class="s">                os.remove(link)  # old link only, never a real file
+</span></span></span><span class="line"><span class="cl"><span class="s">            elif os.path.exists(link):
+</span></span></span><span class="line"><span class="cl"><span class="s">                skipped.append(f&#34;{name}: a real file with that name exists&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">                continue
+</span></span></span><span class="line"><span class="cl"><span class="s">            os.symlink(src, link)
+</span></span></span><span class="line"><span class="cl"><span class="s">            linked += 1
+</span></span></span><span class="line"><span class="cl"><span class="s">        except OSError as err:
+</span></span></span><span class="line"><span class="cl"><span class="s">            skipped.append(f&#34;{name}: {err.strerror}&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">    return linked, skipped
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">def pick_folder(start, count):
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog = Gtk.FileChooserDialog(
+</span></span></span><span class="line"><span class="cl"><span class="s">        title=f&#34;Symlink {count} file(s) to...&#34;,
+</span></span></span><span class="line"><span class="cl"><span class="s">        action=Gtk.FileChooserAction.SELECT_FOLDER,
+</span></span></span><span class="line"><span class="cl"><span class="s">    )
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.add_buttons(&#34;Cancel&#34;, Gtk.ResponseType.CANCEL,
+</span></span></span><span class="line"><span class="cl"><span class="s">                       &#34;Link here&#34;, Gtk.ResponseType.ACCEPT)
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.set_default_response(Gtk.ResponseType.ACCEPT)
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.set_create_folders(True)
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.set_current_folder(start)
+</span></span></span><span class="line"><span class="cl"><span class="s">    dest = None
+</span></span></span><span class="line"><span class="cl"><span class="s">    if dialog.run() == Gtk.ResponseType.ACCEPT:
+</span></span></span><span class="line"><span class="cl"><span class="s">        dest = dialog.get_filename()
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.destroy()
+</span></span></span><span class="line"><span class="cl"><span class="s">    return dest
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">def show(text):
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog = Gtk.MessageDialog(message_type=Gtk.MessageType.WARNING,
+</span></span></span><span class="line"><span class="cl"><span class="s">                               buttons=Gtk.ButtonsType.OK, text=text)
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.run()
+</span></span></span><span class="line"><span class="cl"><span class="s">    dialog.destroy()
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">def main():
+</span></span></span><span class="line"><span class="cl"><span class="s">    files = sys.argv[1:]
+</span></span></span><span class="line"><span class="cl"><span class="s">    if not files:
+</span></span></span><span class="line"><span class="cl"><span class="s">        return
+</span></span></span><span class="line"><span class="cl"><span class="s">    dest = pick_folder(os.path.dirname(os.path.abspath(files[0])), len(files))
+</span></span></span><span class="line"><span class="cl"><span class="s">    if not dest:
+</span></span></span><span class="line"><span class="cl"><span class="s">        return
+</span></span></span><span class="line"><span class="cl"><span class="s">    linked, skipped = link_files(files, dest)
+</span></span></span><span class="line"><span class="cl"><span class="s">    summary = f&#34;Linked {linked} file(s) to {os.path.basename(dest)}&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s">    if skipped:
+</span></span></span><span class="line"><span class="cl"><span class="s">        more = f&#34;\n...and {len(skipped) - 15} more&#34; if len(skipped) &gt; 15 else &#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s">        show(summary + &#34;\n\nSkipped:\n&#34; + &#34;\n&#34;.join(skipped[:15]) + more)
+</span></span></span><span class="line"><span class="cl"><span class="s">    elif shutil.which(&#34;notify-send&#34;):
+</span></span></span><span class="line"><span class="cl"><span class="s">        subprocess.run([&#34;notify-send&#34;, &#34;ninanina&#34;, summary], check=False)
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">if __name__ == &#34;__main__&#34;:
+</span></span></span><span class="line"><span class="cl"><span class="s">    main()
+</span></span></span><span class="line"><span class="cl"><span class="s">PY</span>
+</span></span><span class="line"><span class="cl">chmod +x <span class="s2">&#34;</span><span class="nv">$BIN</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">python3 - <span class="s2">&#34;</span><span class="nv">$UCA</span><span class="s2">&#34;</span> <span class="s2">&#34;</span><span class="nv">$BIN</span><span class="s2">&#34;</span> <span class="s">&lt;&lt;&#39;PY&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s">import os, shlex, sys
+</span></span></span><span class="line"><span class="cl"><span class="s">import xml.etree.ElementTree as ET
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">uca, binary = sys.argv[1:]
+</span></span></span><span class="line"><span class="cl"><span class="s"># Start from the system defaults so &#34;Open Terminal Here&#34; isn&#39;t lost
+</span></span></span><span class="line"><span class="cl"><span class="s">source = uca if os.path.exists(uca) else &#34;/etc/xdg/Thunar/uca.xml&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s">root = ET.parse(source).getroot() if os.path.exists(source) else ET.Element(&#34;actions&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">for action in root.findall(&#34;action&#34;):
+</span></span></span><span class="line"><span class="cl"><span class="s">    if action.findtext(&#34;unique-id&#34;) in (&#34;ninanina&#34;, &#34;ninanina-link&#34;):
+</span></span></span><span class="line"><span class="cl"><span class="s">        root.remove(action)
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">action = ET.SubElement(root, &#34;action&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="s">for tag, text in [
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;icon&#34;, &#34;insert-link&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;name&#34;, &#34;Symlink to...&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;submenu&#34;, &#34;&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;unique-id&#34;, &#34;ninanina&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;command&#34;, f&#34;{shlex.quote(binary)} %F&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;description&#34;, &#34;Symlink the selected images into a folder&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;range&#34;, &#34;*&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;patterns&#34;, &#34;*&#34;),
+</span></span></span><span class="line"><span class="cl"><span class="s">    (&#34;image-files&#34;, None),
+</span></span></span><span class="line"><span class="cl"><span class="s">]:
+</span></span></span><span class="line"><span class="cl"><span class="s">    ET.SubElement(action, tag).text = text
+</span></span></span><span class="line"><span class="cl"><span class="s">
+</span></span></span><span class="line"><span class="cl"><span class="s">ET.indent(root)
+</span></span></span><span class="line"><span class="cl"><span class="s">ET.ElementTree(root).write(uca, encoding=&#34;UTF-8&#34;, xml_declaration=True)
+</span></span></span><span class="line"><span class="cl"><span class="s">PY</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span>
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;Installed. Restart Thunar to load it:  thunar -q   (closes open Thunar windows)&#34;</span>
+</span></span></code></pre></div><h2 id="setting-up-the-action-by-hand">Setting up the action by hand</h2>
+<p>If you&rsquo;d rather add it yourself, go to <strong>Edit → Configure custom actions&hellip;</strong> and click <strong>+</strong>:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Setting</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Name</td>
+					<td><code>Symlink to...</code></td>
+			</tr>
+			<tr>
+					<td>Command</td>
+					<td><code>/home/YOUR_USER/.local/bin/ninanina %F</code></td>
+			</tr>
+			<tr>
+					<td>File Pattern</td>
+					<td><code>*</code></td>
+			</tr>
+			<tr>
+					<td>Appears if selection contains</td>
+					<td>Image Files</td>
+			</tr>
+	</tbody>
+</table>
+<p>You&rsquo;ll still need the Python script in <code>~/.local/bin</code>.</p>
+<h2 id="picking-your-own-name">Picking your own name</h2>
+<p><code>ninanina</code> is just what I call it. To use something else, run this on the installer <strong>before</strong> installing, swapping <code>newname</code> for your chosen name (one word, and not an existing command):</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sed -i <span class="s1">&#39;s/ninanina/newname/g&#39;</span> ninanina.sh
+</span></span><span class="line"><span class="cl">./ ninanina.sh
+</span></span><span class="line"><span class="cl">thunar -q
+</span></span></code></pre></div><p>The <code>sed</code> command finds every <code>ninanina</code> in the installer and replaces it with your name. <strong>The only part you need to change is <code>newname</code></strong>; leave everything else exactly as it is.</p>
+<p>That renames the script, the terminal command and the notification title. The menu entry still says <strong>Symlink to&hellip;</strong>, which you can change under <strong>Edit → Configure custom actions&hellip;</strong>.</p>
+<h2 id="final-thoughts">Final thoughts</h2>
+<p>What used to be a round trip through a text editor and a terminal is now a right-click. If you have a repetitive file chore, Thunar&rsquo;s custom actions are well worth a look before you reach for another application.</p>
+
+    
+    <div class="post-tags">
+      
+        <a href="/tags/linux"><span class="tag">linux</span></a>
+      
+        <a href="/tags/xfce"><span class="tag">xfce</span></a>
+      
+        <a href="/tags/thunar"><span class="tag">thunar</span></a>
+      
+        <a href="/tags/bash"><span class="tag">bash</span></a>
+      
+        <a href="/tags/python"><span class="tag">python</span></a>
+      
+    </div>
+  </article>
+
+  </main>
+  <footer>
+    <p>Copyright 2026 - furycd001</p>
+
+  </footer>
+</body>
+</html>

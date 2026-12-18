@@ -2,6 +2,81 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/tags/bash/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/linux/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/python/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/symlinking-images/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/thunar/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/xfce/</loc>
+    <lastmod>2026-12-17T11:52:52+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/foss/</loc>
+    <lastmod>2026-10-23T12:16:48+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/open-source/</loc>
+    <lastmod>2026-10-23T12:16:48+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/programming/</loc>
+    <lastmod>2026-10-23T12:16:48+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/scripts/</loc>
+    <lastmod>2026-10-23T12:16:48+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/understanding-shebangs/</loc>
+    <lastmod>2026-10-23T12:16:48+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/computers/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/happiness/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/joy/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/ramblings/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/tech/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/when-maintaining-opensource-software-becomes-too-much/</loc>
+    <lastmod>2026-10-23T08:49:47+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/a-bench-at-the-end-of-the-universe/</loc>
+    <lastmod>2026-10-19T12:24:57+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/life/</loc>
+    <lastmod>2026-10-19T12:24:57+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/mindfulness/</loc>
+    <lastmod>2026-10-19T12:24:57+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/thoughts/</loc>
+    <lastmod>2026-10-19T12:24:57+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/digitalfreedom/</loc>
+    <lastmod>2026-10-18T19:42:08+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/learning-to-let-go-of-the-download-button/</loc>
+    <lastmod>2026-10-18T19:42:08+01:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/tags/apt/</loc>
     <lastmod>2026-09-22T11:17:54+01:00</lastmod>
   </url><url>
@@ -11,22 +86,13 @@
     <loc>http://localhost:1313/posts/dummy-packages/</loc>
     <lastmod>2026-09-22T11:17:54+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/linux/</loc>
-    <lastmod>2026-09-22T11:17:54+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/packages/</loc>
     <lastmod>2026-09-22T11:17:54+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/pacman/</loc>
     <lastmod>2026-09-22T11:17:54+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-09-22T11:17:54+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/software/</loc>
-    <lastmod>2026-09-22T11:17:54+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-09-22T11:17:54+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/centos/</loc>
@@ -50,20 +116,8 @@
     <loc>http://localhost:1313/tags/internet/</loc>
     <lastmod>2026-09-10T08:16:39+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/ramblings/</loc>
-    <lastmod>2026-09-10T08:16:39+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/the-internets-teaser-trap/</loc>
     <lastmod>2026-09-10T08:16:39+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/thoughts/</loc>
-    <lastmod>2026-09-10T08:16:39+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/digitalfreedom/</loc>
-    <lastmod>2026-09-02T14:25:08+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/mindfulness/</loc>
-    <lastmod>2026-09-02T14:25:08+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/the-things-we-save/</loc>
     <lastmod>2026-09-02T14:25:08+01:00</lastmod>
@@ -89,9 +143,6 @@
     <loc>http://localhost:1313/posts/digital-freedom/</loc>
     <lastmod>2026-07-21T07:55:26+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/foss/</loc>
-    <lastmod>2026-07-21T07:55:26+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/openformats/</loc>
     <lastmod>2026-07-21T07:55:26+01:00</lastmod>
   </url><url>
@@ -110,12 +161,6 @@
     <loc>http://localhost:1313/tags/code/</loc>
     <lastmod>2025-11-08T10:29:55+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/open-source/</loc>
-    <lastmod>2025-11-08T10:29:55+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/programming/</loc>
-    <lastmod>2025-11-08T10:29:55+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/rust/</loc>
     <lastmod>2025-11-08T10:29:55+00:00</lastmod>
   </url><url>
@@ -123,9 +168,6 @@
     <lastmod>2025-10-11T10:33:50+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/calm/</loc>
-    <lastmod>2025-10-11T10:33:50+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/life/</loc>
     <lastmod>2025-10-11T10:33:50+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/a-calmer-internet/</loc>
@@ -152,14 +194,8 @@
     <loc>http://localhost:1313/tags/proprietary-software/</loc>
     <lastmod>2025-08-16T10:01:50+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/tech/</loc>
-    <lastmod>2025-08-16T10:01:50+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/dump-ms-office/</loc>
     <lastmod>2025-08-16T10:01:50+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/computers/</loc>
-    <lastmod>2025-08-11T08:08:41+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/i-just-want-my-dang-computer-to-work/</loc>
     <lastmod>2025-08-11T08:08:41+01:00</lastmod>
@@ -264,9 +300,6 @@
     <lastmod>2025-05-16T07:40:40+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/joe/</loc>
-    <lastmod>2025-05-16T07:40:40+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/joy/</loc>
     <lastmod>2025-05-16T07:40:40+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/morning/</loc>
@@ -413,16 +446,10 @@
     <loc>http://localhost:1313/tags/fashionwithheart/</loc>
     <lastmod>2024-10-28T09:59:56+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/bash/</loc>
-    <lastmod>2024-09-06T10:49:33+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/basics-of-creating-an-interactive-bash-script/</loc>
     <lastmod>2024-09-06T10:49:33+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/coding/</loc>
-    <lastmod>2024-09-06T10:49:33+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/scripts/</loc>
     <lastmod>2024-09-06T10:49:33+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/terminal/</loc>
@@ -464,9 +491,6 @@
     <loc>http://localhost:1313/posts/finding-joy-in-linux/</loc>
     <lastmod>2024-08-14T06:32:12+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/happiness/</loc>
-    <lastmod>2024-08-14T06:32:12+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/bookmarks/</loc>
     <lastmod>2024-08-11T10:12:52+01:00</lastmod>
   </url><url>
@@ -501,9 +525,6 @@
     <lastmod>2024-07-09T07:03:09+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/plugin/</loc>
-    <lastmod>2024-07-09T07:03:09+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/python/</loc>
     <lastmod>2024-07-09T07:03:09+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/sublime-text/</loc>
@@ -649,9 +670,6 @@
   </url><url>
     <loc>http://localhost:1313/tags/vancity-vanlife/</loc>
     <lastmod>2024-06-05T07:43:39+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/the-edge-of-the-universe/</loc>
-    <lastmod>2024-06-04T21:48:13+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/chromes-fruity-fiasco/</loc>
     <lastmod>2024-06-04T21:02:55+01:00</lastmod>

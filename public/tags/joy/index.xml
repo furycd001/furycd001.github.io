@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 16 May 2025 07:40:40 +0100</lastBuildDate>
+			<lastBuildDate>Fri, 23 Oct 2026 08:49:47 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/joy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>When Maintaining Opensource Software Becomes Too Much</title>
+				<link>http://localhost:1313/posts/when-maintaining-opensource-software-becomes-too-much/</link>
+				<pubDate>Fri, 23 Oct 2026 08:49:47 +0100</pubDate>
+				<guid>http://localhost:1313/posts/when-maintaining-opensource-software-becomes-too-much/</guid>
+				<description>&lt;p&gt;The Gentoo Linux community is facing a small but revealing reminder of one of the biggest challenges in open-source software: keeping a project alive is not always as simple as making the source code available.&lt;/p&gt;&#xA;&lt;p&gt;On 24 October 2026, Gentoo is scheduled to remove Chromium from its official repository unless someone takes responsibility for maintaining it. The decision follows mounting difficulties keeping the browser updated, testing new releases and managing the enormous amount of work involved in building it from source. Reports indicate that compilation can take up to 16 hours on a laptop, while ongoing maintenance demands several hours of work each week.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Morning Coffee</title>
 				<link>http://localhost:1313/posts/morning-coffee/</link>
