@@ -351,3 +351,18 @@ table th {
 .icon {
   filter: brightness(0) saturate(100%) invert(81%) sepia(56%) saturate(401%) hue-rotate(345deg) brightness(84%) contrast(76%);
 }
+
+/* cognac-mobilefix */
+html {
+  background-color: #2A1D19;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  min-height: 100%;
+}
+
+table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+}

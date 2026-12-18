@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Programming on Grey Matter</title>
+		<link>http://localhost:1313/tags/programming/</link>
+		<description>Recent content in Programming on Grey Matter</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Oct 2026 12:16:48 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Understanding Shebangs</title>
+				<link>http://localhost:1313/posts/understanding-shebangs/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/posts/understanding-shebangs/</guid>
+				<description>&lt;p&gt;At the very top of a shell script, there is often a seemingly insignificant line that determines how the entire script is executed: the shebang. It begins with &lt;code&gt;#!&lt;/code&gt;, but the words and paths that follow can make a meaningful difference to portability, compatibility and reliability.&lt;/p&gt;&#xA;&lt;p&gt;Consider these three examples:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/bash&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/usr/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;All three are intended to launch Bash, but they approach the task differently.&lt;/p&gt;&#xA;&lt;p&gt;The first specifies Bash&amp;rsquo;s location directly. On many Linux systems, &lt;code&gt;/bin/bash&lt;/code&gt; is perfectly valid, although some systems place it elsewhere or use a merged &lt;code&gt;/usr&lt;/code&gt; layout where &lt;code&gt;/bin&lt;/code&gt; points to &lt;code&gt;/usr/bin&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A Mild Rant About Rust</title>
+				<link>http://localhost:1313/posts/a-mild-rant-about-rust/</link>
+				<pubDate>Sat, 08 Nov 2025 10:29:55 +0000</pubDate>
+				<guid>http://localhost:1313/posts/a-mild-rant-about-rust/</guid>
+				<description>&lt;p&gt;Rust is often treated like the saviour of modern programming, a language that promises safety, performance, and purity all in one shiny package. In reality, it’s an overhyped experiment that’s being force-fed into every corner of the software world, regardless of whether it actually fits. The obsession with rewriting decades of stable, battle-tested C code in Rust isn’t progress, it’s hubris disguised as innovation.&lt;/p&gt;&#xA;&lt;p&gt;The recent push to replace GNU Coreutils with the Rust-based uutils project is a prime example of enthusiasm overtaking practicality.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reimagining Terminal Software</title>
+				<link>http://localhost:1313/posts/reimagining-terminal-software/</link>
+				<pubDate>Fri, 23 Aug 2024 06:54:17 +0100</pubDate>
+				<guid>http://localhost:1313/posts/reimagining-terminal-software/</guid>
+				<description>&lt;p&gt;In the world of technology, there’s something quietly beautiful about the way people are revisiting and reimagining old terminal software. These programs, with their roots dating back to the early days of computing, have been the backbone of countless systems for decades. But as technology evolves, so do the ways we interact with it.&lt;/p&gt;&#xA;&lt;p&gt;Some modern developers are taking these time-tested tools and giving them a fresh coat of paint, not to erase the past but to enhance it. By rewriting and tweaking the old software, they aim to improve functionality, make interfaces more intuitive, or simply adapt the software to meet today’s needs. It’s a delicate balance—respecting the original while embracing the possibilities of the new.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

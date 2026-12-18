@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bash on Grey Matter</title>
+		<link>http://localhost:1313/tags/bash/</link>
+		<description>Recent content in Bash on Grey Matter</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 11:52:52 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/bash/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Symlinking Images Straight From Thunar</title>
+				<link>http://localhost:1313/posts/symlinking-images/</link>
+				<pubDate>Thu, 17 Dec 2026 11:52:52 +0000</pubDate>
+				<guid>http://localhost:1313/posts/symlinking-images/</guid>
+				<description>&lt;p&gt;Symlinking images is one of those little jobs I do constantly. My old method got there in the end, but it took a text editor, a terminal and a fair bit of careful typing. These days it&amp;rsquo;s a right-click in Thunar: select the images, choose a folder and that&amp;rsquo;s it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-old-way&#34;&gt;The old way&lt;/h2&gt;&#xA;&lt;p&gt;I had this small function in my &lt;code&gt;.bashrc&lt;/code&gt;:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# Symlink images..&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;ninanina&lt;span style=&#34;color:#f92672&#34;&gt;()&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;{&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    local dest&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;$1&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    shift&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; file in &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;$@&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;; &lt;span style=&#34;color:#66d9ef&#34;&gt;do&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        ln -sf &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;$PWD&lt;span style=&#34;color:#e6db74&#34;&gt;/&lt;/span&gt;$file&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;$dest&lt;span style=&#34;color:#e6db74&#34;&gt;/&lt;/span&gt;$file&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        echo &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Linked &lt;/span&gt;$file&lt;span style=&#34;color:#e6db74&#34;&gt; to &lt;/span&gt;$dest&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;done&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;}&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The function was fine. Feeding it was the problem:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Understanding Shebangs</title>
+				<link>http://localhost:1313/posts/understanding-shebangs/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/posts/understanding-shebangs/</guid>
+				<description>&lt;p&gt;At the very top of a shell script, there is often a seemingly insignificant line that determines how the entire script is executed: the shebang. It begins with &lt;code&gt;#!&lt;/code&gt;, but the words and paths that follow can make a meaningful difference to portability, compatibility and reliability.&lt;/p&gt;&#xA;&lt;p&gt;Consider these three examples:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/bash&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/usr/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;All three are intended to launch Bash, but they approach the task differently.&lt;/p&gt;&#xA;&lt;p&gt;The first specifies Bash&amp;rsquo;s location directly. On many Linux systems, &lt;code&gt;/bin/bash&lt;/code&gt; is perfectly valid, although some systems place it elsewhere or use a merged &lt;code&gt;/usr&lt;/code&gt; layout where &lt;code&gt;/bin&lt;/code&gt; points to &lt;code&gt;/usr/bin&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Basics of Creating an Interactive Bash Script</title>
+				<link>http://localhost:1313/posts/basics-of-creating-an-interactive-bash-script/</link>
+				<pubDate>Fri, 06 Sep 2024 10:49:33 +0100</pubDate>
+				<guid>http://localhost:1313/posts/basics-of-creating-an-interactive-bash-script/</guid>
+				<description>&lt;p&gt;Creating an interactive bash script is like adding a dash of magic to your terminal adventures!! It’s a fun and clever way to automate repetitive tasks and make your command-line experience smoother and more enjoyable. Here’s a little guide to sprinkle some scripting sparkle into your life:&lt;/p&gt;&#xA;&lt;h3 id=&#34;create-the-script-file&#34;&gt;Create the Script File:&lt;/h3&gt;&#xA;&lt;p&gt;Start by creating a new file for your script. Open your terminal and use a text editor to create a file, such as &lt;code&gt;vim script-whatever.sh&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

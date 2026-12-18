@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Software on Grey Matter</title>
+		<link>http://localhost:1313/tags/software/</link>
+		<description>Recent content in Software on Grey Matter</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Sep 2026 11:17:54 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/software/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dummy Packages on Linux</title>
+				<link>http://localhost:1313/posts/dummy-packages/</link>
+				<pubDate>Tue, 22 Sep 2026 11:17:54 +0100</pubDate>
+				<guid>http://localhost:1313/posts/dummy-packages/</guid>
+				<description>&lt;p&gt;If you&amp;rsquo;ve spent any time managing software on Linux, you may eventually come across something called a dummy package. The name can make it sound a little pointless, but dummy packages actually serve a useful purpose.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-a-dummy-package&#34;&gt;What is a dummy package?&lt;/h2&gt;&#xA;&lt;p&gt;A dummy package is essentially a package that contains little or no actual software. Instead, its purpose is to stand in for another package or satisfy a dependency that a piece of software expects to find.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CERN Chooses Debian Rather Than Throwing Away Working Hardware</title>
+				<link>http://localhost:1313/posts/cern-chooses-debian/</link>
+				<pubDate>Mon, 14 Sep 2026 12:37:42 +0100</pubDate>
+				<guid>http://localhost:1313/posts/cern-chooses-debian/</guid>
+				<description>&lt;p&gt;CERN, the organisation behind the Large Hadron Collider, is making an interesting change to part of its Linux infrastructure: more than roughly 2,200 specialised computers used to control the accelerator complex are being moved from the Red Hat family of Linux distributions over to Debian 13.&lt;/p&gt;&#xA;&lt;p&gt;The reason is a surprisingly good example of how software decisions can have very real hardware consequences.&lt;/p&gt;&#xA;&lt;p&gt;RHEL 9 raised the minimum supported x86-64 CPU baseline to x86-64-v2. For CERN&amp;rsquo;s accelerator-control computers, that would have made approximately 47% of the existing machines unsuitable. RHEL 10 raises the baseline again to x86-64-v3, potentially affecting another 17% of the remaining systems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Art of Waiting</title>
+				<link>http://localhost:1313/posts/the-art-of-waiting/</link>
+				<pubDate>Tue, 21 Jul 2026 07:29:54 +0100</pubDate>
+				<guid>http://localhost:1313/posts/the-art-of-waiting/</guid>
+				<description>&lt;p&gt;We live in a world that seems increasingly obsessed with speed.&lt;/p&gt;&#xA;&lt;p&gt;We expect our computers to start instantly, our applications to open immediately, and every action we take to produce an almost instantaneous response. When something takes a few seconds longer than we expect, we often describe it as &lt;em&gt;&amp;ldquo;slow&amp;rdquo;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;But I sometimes wonder if we&amp;rsquo;ve simply become too impatient.&lt;/p&gt;&#xA;&lt;p&gt;I am not against fast software. Of course I enjoy it when something happens immediately, and there is something wonderfully satisfying about using software that feels responsive and effortless. But I don&amp;rsquo;t believe that speed is the only measure of good software, nor do I believe that every moment spent waiting is necessarily a wasted moment.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Why It’s Time to Dump microsoft office and Embrace LibreOffice</title>
+				<link>http://localhost:1313/posts/dump-ms-office/</link>
+				<pubDate>Sat, 16 Aug 2025 10:01:50 +0100</pubDate>
+				<guid>http://localhost:1313/posts/dump-ms-office/</guid>
+				<description>&lt;h2 id=&#34;stop-paying-for-your-own-digital-handcuffs&#34;&gt;Stop paying for your own digital handcuffs..&lt;/h2&gt;&#xA;&lt;p&gt;For years, microsoft has built its empire on a simple strategy: lock people in, make switching for them painful, and then slowly turn up the heat. LibreOffice recently called them out for their “artificially complex” office XML format, a deliberate choice designed to make interoperability a nightmare for anyone outside microsoft’s walled garden.&lt;/p&gt;&#xA;&lt;p&gt;Think of it like a railway system that’s supposedly open to all, but the control systems are so needlessly complicated that only one company can realistically run trains on it. Passengers don’t realize they’re trapped until ticket prices soar or service gets cut, and by then, the only choice is to pay more or accept worse service.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reimagining Terminal Software</title>
+				<link>http://localhost:1313/posts/reimagining-terminal-software/</link>
+				<pubDate>Fri, 23 Aug 2024 06:54:17 +0100</pubDate>
+				<guid>http://localhost:1313/posts/reimagining-terminal-software/</guid>
+				<description>&lt;p&gt;In the world of technology, there’s something quietly beautiful about the way people are revisiting and reimagining old terminal software. These programs, with their roots dating back to the early days of computing, have been the backbone of countless systems for decades. But as technology evolves, so do the ways we interact with it.&lt;/p&gt;&#xA;&lt;p&gt;Some modern developers are taking these time-tested tools and giving them a fresh coat of paint, not to erase the past but to enhance it. By rewriting and tweaking the old software, they aim to improve functionality, make interfaces more intuitive, or simply adapt the software to meet today’s needs. It’s a delicate balance—respecting the original while embracing the possibilities of the new.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

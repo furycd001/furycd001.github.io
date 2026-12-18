@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Understanding Shebangs | Grey Matter</title>
+
+    <link rel="stylesheet" href="/css/main.css">
+
+
+      <script src="/js/main.js"></script>
+
+
+</head>
+<body>
+  <header>
+    <header>
+  <div class="header-content">
+    <h1><a href="http://localhost:1313/">Grey Matter</a></h1>
+    
+  </div>
+
+  <div class="header-actions">
+    <div class="tags">
+      
+        <a href="/tags"><img src="/hashtag.svg" alt="Tags" class="icon"></a>
+      
+    </div>
+
+    <div class="external-links">
+      
+        <a href="http://localhost:1313/index.xml"><img src="/rss.svg" alt="RSS" class="icon"></a>
+      
+      
+        <a href="https://github.com/furycd001"><img src="/github.svg" alt="GitHub" class="icon"></a>
+      
+      
+        <a href="https://github.com/furycd001/dots"><img src="/dotfiles.svg" alt="Dots" class="icon"></a>
+      
+      
+        <a href="https://fosstodon.org/@Furycd001"><img src="/mastodon.svg" alt="Mastodon" class="icon"></a>
+      
+      
+        <a href="mailto:jonnybowes2000@googlemail.com"><img src="/email.svg" alt="Email" class="icon"></a>
+      
+      
+        <a href="https://paypal.me/furycd001?country.x=GB&amp;locale.x=en_GB"><img src="/donate.svg" alt="Donate" class="icon"></a>
+      
+    </div>
+  </div>
+</header>
+
+  </header>
+  <main>
+    
+  <article>
+    <header class="post-header">
+      <h1 class="post-title">Understanding Shebangs</h1>
+      <p class="post-date">October 23, 2026</p>
+    </header>
+    
+    <p>At the very top of a shell script, there is often a seemingly insignificant line that determines how the entire script is executed: the shebang. It begins with <code>#!</code>, but the words and paths that follow can make a meaningful difference to portability, compatibility and reliability.</p>
+<p>Consider these three examples:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e">#!/bin/bash
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env bash</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/env bash</span>
+</span></span></code></pre></div><p>All three are intended to launch Bash, but they approach the task differently.</p>
+<p>The first specifies Bash&rsquo;s location directly. On many Linux systems, <code>/bin/bash</code> is perfectly valid, although some systems place it elsewhere or use a merged <code>/usr</code> layout where <code>/bin</code> points to <code>/usr/bin</code>.</p>
+<p>The second asks <code>/usr/bin/env</code> to locate Bash through the current <code>PATH</code>. This makes it useful when Bash is installed in different locations, particularly across Linux, macOS and other Unix-like systems.</p>
+<p>The third does essentially the same thing, but calls <code>env</code> from <code>/bin/env</code> instead. That path exists on some systems, but not all. On a typical modern Arch Linux installation, <code>/usr/bin/env</code> is the conventional choice, so there is little reason to prefer <code>/bin/env</code> unless you have a specific compatibility requirement.</p>
+<h2 id="the-many-faces-of-a-bash-shebang">The many faces of a Bash shebang</h2>
+<p>Here are some common variations and what they mean:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Shebang</th>
+					<th>What it does</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>#!/bin/bash</code></td>
+					<td>Runs Bash from <code>/bin/bash</code>.</td>
+			</tr>
+			<tr>
+					<td><code>#!/usr/bin/bash</code></td>
+					<td>Runs Bash from <code>/usr/bin/bash</code>, where available.</td>
+			</tr>
+			<tr>
+					<td><code>#!/usr/bin/env bash</code></td>
+					<td>Finds Bash using <code>PATH</code>.</td>
+			</tr>
+			<tr>
+					<td><code>#!/bin/env bash</code></td>
+					<td>Finds Bash using <code>PATH</code>, if <code>env</code> exists at <code>/bin/env</code>.</td>
+			</tr>
+			<tr>
+					<td><code>#!/usr/local/bin/bash</code></td>
+					<td>Uses a locally installed Bash, common on some BSD and macOS setups.</td>
+			</tr>
+			<tr>
+					<td><code>#!/opt/homebrew/bin/bash</code></td>
+					<td>Uses Bash installed in the standard Apple Silicon Homebrew location.</td>
+			</tr>
+			<tr>
+					<td><code>#!/usr/bin/env -S bash -e</code></td>
+					<td>Uses <code>env -S</code> to pass Bash and the <code>-e</code> option as separate arguments.</td>
+			</tr>
+			<tr>
+					<td><code>#!/bin/bash -e</code></td>
+					<td>Starts Bash with <code>-e</code>, which exits on many unhandled command failures.</td>
+			</tr>
+			<tr>
+					<td><code>#!/bin/bash -x</code></td>
+					<td>Starts Bash with execution tracing enabled.</td>
+			</tr>
+	</tbody>
+</table>
+<p>The important distinction is that a shebang is not a shell command. The operating system interprets it when you execute a script directly, so its rules differ from those of a normal command line. Options such as <code>-e</code> and <code>-x</code> also change a script&rsquo;s behaviour, rather than merely specifying where Bash lives.</p>
+<h2 id="what-about-other-shells">What about other shells?</h2>
+<p>The same principle applies to other interpreters and shells:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e">#!/bin/sh
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env sh</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/dash</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env dash</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/zsh</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env zsh</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/ksh</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env ksh</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/csh</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env csh</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/bin/tcsh</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env tcsh</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env fish</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env python3</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env perl</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env ruby</span>
+</span></span></code></pre></div><p>Each line selects a different interpreter. Although Bash and <code>sh</code> share much of their syntax, they are not interchangeable in every situation. On Arch Linux, <code>/bin/sh</code> is normally a link to another POSIX-compatible shell, such as <code>bash</code> or <code>dash</code> on systems configured that way. Scripts written for <code>sh</code> should stick to POSIX shell syntax rather than relying on Bash-specific features such as arrays, <code>[[ ... ]]</code> or process substitution.</p>
+<p>Similarly, <code>csh</code>, <code>tcsh</code>, <code>zsh</code> and <code>fish</code> have their own syntax and behaviours. Changing a shebang does not magically convert a script written for one shell into a script compatible with another.</p>
+<h2 id="so-which-shebang-should-you-use">So, which shebang should you use?</h2>
+<p>For a Bash script, my general recommendation is:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env bash
+</span></span></span></code></pre></div><p>It is a sensible choice when you want Bash to be located through <code>PATH</code>, rather than assuming a particular installation path. If you specifically want the system&rsquo;s Bash at a known location, <code>#!/bin/bash</code> is equally reasonable on systems where that path is guaranteed.</p>
+<p>One final detail is worth remembering: the shebang does not determine everything about how a script runs. If you execute <code>bash something.sh</code>, you explicitly choose Bash, and the shebang is ignored. If you execute <code>./something.sh</code>, the shebang normally determines the interpreter, provided the file is executable and the path is valid.</p>
+<p>Ultimately, a shebang might be only a single line at the top of a script, but it plays an important role in how that script is executed. Taking a moment to choose the right one can help avoid unnecessary complications, improve portability and make your scripts easier to maintain. It&rsquo;s a small detail, perhaps easy to overlook, but one that is well worth getting right.</p>
+
+    
+    <div class="post-tags">
+      
+        <a href="/tags/linux"><span class="tag">linux</span></a>
+      
+        <a href="/tags/scripts"><span class="tag">scripts</span></a>
+      
+        <a href="/tags/bash"><span class="tag">bash</span></a>
+      
+        <a href="/tags/foss"><span class="tag">foss</span></a>
+      
+        <a href="/tags/open-source"><span class="tag">open source</span></a>
+      
+        <a href="/tags/programming"><span class="tag">programming</span></a>
+      
+    </div>
+  </article>
+
+  </main>
+  <footer>
+    <p>Copyright 2026 - furycd001</p>
+
+  </footer>
+</body>
+</html>

@@ -1,0 +1,353 @@
+/* main.css */
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/OpenSans-Variable.ttf') format('truetype-variations');
+  font-weight: 300 800;
+  font-style: normal;
+}
+
+html {
+  background: linear-gradient(135deg, #1E1512, #2A1D19, #332720);
+  background-attachment: fixed;
+}
+
+body {
+  background-color: transparent;
+  color: #C2A968;
+  font-family: 'Open Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-size: 1.05rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  margin: 1rem;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0rem;
+  margin-bottom: 20px;
+  flex: auto;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 0 2rem; 
+  }
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.site-title {
+  margin: 0;
+}
+
+.header-actions img.icon {
+  vertical-align: middle;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.tags {
+  margin-right: 1rem;
+}
+
+.external-links {
+  display: flex;
+  align-items: center;
+}
+
+.external-links a {
+  color: #C2A968;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.external-links a:first-child {
+  margin-left: 0;
+}
+
+a {
+  color: #C2A968;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+p a {
+  color: #C2A968;
+  font-weight: bold;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: #D4BC7E;
+}
+
+li {
+  list-style-type: "+ ";
+}
+
+ul li::marker {
+    font-weight: bold;
+}
+
+.styled {
+  font-size: 8rem;
+  display: block;
+  text-align: center; 
+  margin: auto;
+}
+
+.styled1 {
+  font-size: 2rem;
+  display: block;
+  text-align: center; 
+  margin: auto;
+  padding-bottom: 2em;
+}
+
+h2 {
+  margin-bottom: 0rem;
+}
+
+.post-header {
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.post-header p.post-date {
+  display: block;
+  margin-top: 0.4rem;
+  margin-bottom: 2rem;
+  font-size: 0.9em;
+  color: #C2A968;
+}
+
+.post-title {
+  font-size: 1.6rem;
+  color: #C2A968;
+}
+
+/* Compact post list, dineshpandiyan.com-style */
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin: 1rem 0 2rem;
+}
+
+.post-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.post-list-title {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #C2A968;
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.post-list-title:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.post-item p.post-date {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #C2A968;
+  letter-spacing: 0.01em;
+}
+
+.post-tags {
+  margin-top: 1em;
+}
+
+.post-tags {
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #3A2C26;
+  color: #C2A968;
+  padding: 0.2em 0.8em;
+  margin-right: 0.4em;
+  margin-bottom: 0.4em;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.tag:hover {
+  background-color: #44342E;
+  color: #D4BC7E;
+}
+
+.tag a {
+  color: #C2A968;
+  text-decoration: none;
+}
+
+p {
+  line-height: 2;
+  padding-bottom: 1.1rem;
+}
+
+blockquote {
+  font-weight: bold;
+  font-style: italic;
+  margin: 1.4em 8px;
+  padding: 0.4em 8px;
+  color: #C2A968;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.pagination a {
+  margin: 0 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+  background-color: #3A2C26;
+  color: #C2A968;
+  border-radius: 4px;
+}
+
+.pagination a:hover {
+  background-color: #44342E;
+  color: #D4BC7E;
+}
+
+code {
+  background-color: #241A16;
+  color: #F3ECE4;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+pre {
+  background-color: #241A16 !important;
+  color: #F3ECE4;
+  padding: 1em;
+  border-radius: 4px;
+  overflow: auto;
+  font-family: monospace;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+table {
+  width: auto;
+  max-width: 100%;
+  border-collapse: collapse;
+  margin: 2em 0;
+  font-size: 0.95rem;
+  background-color: #3A2C26;
+  color: #C2A968;
+  border: 1px solid #2C211C;
+  border-radius: 4px;
+}
+
+thead {
+  background-color: #44342E;
+}
+
+thead th {
+  text-align: left;
+  padding: 0.75em 1em;
+  font-weight: 700;
+  border-bottom: 1px solid #2C211C;
+  border-left: 1px solid #2C211C;;
+}
+
+tbody tr {
+  border-top: 1px solid #3A2C26;
+}
+
+
+
+table td,
+table th {
+  white-space: nowrap;
+  padding: 0.8em;
+  border: 1px solid #2C211C;;
+}
+
+/* ---- Code block syntax colours: Cognac (Sublime Text colour scheme) ---- */
+.chroma { color: #F3ECE4; }
+.chroma .hl { background-color: #2E211C; display: block; width: 100%; }
+.chroma .lnt, .chroma .ln { color: #6B4038; }
+/* comments */
+.chroma .c, .chroma .ch, .chroma .cm, .chroma .c1, .chroma .cs, .chroma .cp, .chroma .cpf { color: #8A7A6E; font-style: italic; }
+/* strings */
+.chroma .s, .chroma .sa, .chroma .sb, .chroma .sc, .chroma .dl, .chroma .sd, .chroma .s2, .chroma .sh, .chroma .sx, .chroma .sr, .chroma .s1, .chroma .ss { color: #8A9A6B; }
+.chroma .se, .chroma .si { color: #A8BB86; }
+/* numbers & constants */
+.chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .il, .chroma .mo, .chroma .no { color: #C2A968; }
+.chroma .kc, .chroma .bp { color: #D4BC7E; font-style: italic; }
+/* keywords */
+.chroma .k, .chroma .kn, .chroma .kp, .chroma .kr { color: #9A3F52; font-weight: bold; }
+.chroma .o, .chroma .ow { color: #B5717E; }
+.chroma .kd, .chroma .kt { color: #5E7789; font-weight: bold; }
+/* types / classes */
+.chroma .nc, .chroma .ne { color: #D4BC7E; font-weight: bold; }
+/* functions */
+.chroma .nf, .chroma .fm, .chroma .nb { color: #5BA6D8; }
+/* variables */
+.chroma .n, .chroma .nl, .chroma .nn, .chroma .nx, .chroma .py, .chroma .nv, .chroma .vc, .chroma .vg, .chroma .vi, .chroma .vm { color: #D9CDC2; }
+/* decorators / annotations */
+.chroma .nd { color: #C9748C; }
+/* tags & attributes */
+.chroma .nt { color: #9A3F52; }
+.chroma .na { color: #85AFA6; }
+/* punctuation */
+.chroma .p { color: #8A7A6E; }
+/* markup / diff */
+.chroma .gh, .chroma .gu { color: #D4BC7E; font-weight: bold; }
+.chroma .gd { color: #B5717E; }
+.chroma .gi { color: #A8BB86; }
+.chroma .ge { font-style: italic; }
+.chroma .gs { font-weight: bold; }
+.chroma .gr, .chroma .gt { color: #FC4138; }
+.chroma .go, .chroma .gp { color: #8A7A6E; }
+.chroma .err { color: #F3ECE4; background-color: #FC4138; }
+
+
+/* cognac-icons: recolour the white header icons to #C2A968 */
+.icon {
+  filter: brightness(0) saturate(100%) invert(81%) sepia(56%) saturate(401%) hue-rotate(345deg) brightness(84%) contrast(76%);
+}

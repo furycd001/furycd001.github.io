@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Foss on Grey Matter</title>
+		<link>http://localhost:1313/tags/foss/</link>
+		<description>Recent content in Foss on Grey Matter</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Oct 2026 12:16:48 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/foss/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Understanding Shebangs</title>
+				<link>http://localhost:1313/posts/understanding-shebangs/</link>
+				<pubDate>Fri, 23 Oct 2026 12:16:48 +0100</pubDate>
+				<guid>http://localhost:1313/posts/understanding-shebangs/</guid>
+				<description>&lt;p&gt;At the very top of a shell script, there is often a seemingly insignificant line that determines how the entire script is executed: the shebang. It begins with &lt;code&gt;#!&lt;/code&gt;, but the words and paths that follow can make a meaningful difference to portability, compatibility and reliability.&lt;/p&gt;&#xA;&lt;p&gt;Consider these three examples:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/bash&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/usr/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#!/bin/env bash&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;All three are intended to launch Bash, but they approach the task differently.&lt;/p&gt;&#xA;&lt;p&gt;The first specifies Bash&amp;rsquo;s location directly. On many Linux systems, &lt;code&gt;/bin/bash&lt;/code&gt; is perfectly valid, although some systems place it elsewhere or use a merged &lt;code&gt;/usr&lt;/code&gt; layout where &lt;code&gt;/bin&lt;/code&gt; points to &lt;code&gt;/usr/bin&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A Small Attempt at Digital Freedom</title>
+				<link>http://localhost:1313/posts/digital-freedom/</link>
+				<pubDate>Tue, 21 Jul 2026 07:55:26 +0100</pubDate>
+				<guid>http://localhost:1313/posts/digital-freedom/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;ve been thinking lately about the files I create and the formats I use to store them.&lt;/p&gt;&#xA;&lt;p&gt;On Linux, I&amp;rsquo;ve always appreciated the feeling of freedom that comes with being able to choose my own path. I can install what I want, configure things the way I like, and use programs that don&amp;rsquo;t necessarily belong to one particular company or ecosystem.&lt;/p&gt;&#xA;&lt;p&gt;But I&amp;rsquo;ve started wondering about something else.&lt;/p&gt;&#xA;&lt;p&gt;What happens to the files I create?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Transition From X11 to wayland</title>
+				<link>http://localhost:1313/posts/the-transition-from-x11-to-wayland/</link>
+				<pubDate>Thu, 31 Jul 2025 06:53:47 +0100</pubDate>
+				<guid>http://localhost:1313/posts/the-transition-from-x11-to-wayland/</guid>
+				<description>&lt;p&gt;Traditionally, Linux desktops have used X11 (via X.Org Server) to render windows and manage input. wayland emerged as a modern, simpler, and more secure protocol, with compositors like GNOME’s Mutter, KDE’s KWin, Sway, Weston, and others implementing it.&lt;/p&gt;&#xA;&lt;p&gt;Yet most existing applications, and many workflows, rely on X11. That’s why Xwayland was created, to serve as a bridge that allows X11 applications to function within a wayland environment. It translates X protocol requests into wayland-compatible ones, allowing legacy applications to continue running, often with little to no disruption.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A Thoughtful Guide to X11 Desktop Environments</title>
+				<link>http://localhost:1313/posts/a-thoughtful-guide-to-x11/</link>
+				<pubDate>Thu, 03 Jul 2025 07:35:45 +0100</pubDate>
+				<guid>http://localhost:1313/posts/a-thoughtful-guide-to-x11/</guid>
+				<description>&lt;p&gt;In the ever-evolving world of Linux desktop environments, there&amp;rsquo;s been a clear trend: &lt;strong&gt;Wayland&lt;/strong&gt; is growing. It&amp;rsquo;s sleek, modern, and promises a more secure and efficient future. But for many of us, &lt;strong&gt;Xorg (X11)&lt;/strong&gt; still represents stability, flexibility, and control.&lt;/p&gt;&#xA;&lt;p&gt;Whether you&amp;rsquo;re on older hardware, running highly configurable window managers, or just appreciate the tried-and-true reliability of X11, this post is for you.&lt;/p&gt;&#xA;&lt;p&gt;Let’s explore the wide variety of &lt;strong&gt;Xorg-based desktop environments&lt;/strong&gt; that continue to thrive, not as resistance to change, but as a celebration of &lt;em&gt;freedom of choice&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
